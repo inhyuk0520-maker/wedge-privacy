@@ -1,7 +1,7 @@
 # Wedge — Privacy Policy / 개인정보 처리방침
 
 Public privacy policy page for **Wedge** (Wear OS visual countdown timer).
-Published via GitHub Pages → <https://inhyukcho.github.io/wedge-privacy/>
+Published via GitHub Pages → <https://inhyuk0520-maker.github.io/wedge-privacy/>
 
 ---
 
